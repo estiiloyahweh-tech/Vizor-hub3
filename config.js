@@ -1,6 +1,6 @@
 /* Preencha com os dados do seu projeto Supabase. Não coloque service_role aqui. */
 window.VIZOR_CONFIG = {
-  SUPABASE_URL: 'COLE_A_URL_DO_SUPABASE',
-  SUPABASE_ANON_KEY: 'COLE_A_CHAVE_ANON_PUBLICA',
+  SUPABASE_URL: 'https://yjytfjmemzvjsfyqozdt.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_UbkfbhCluTl51burH7Kr7Q_K1wvaeob',
   OWNER_EMAIL: 'SEU_EMAIL_DE_DIRETOR'
 };
