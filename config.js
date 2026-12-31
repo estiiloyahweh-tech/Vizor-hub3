@@ -2,5 +2,5 @@
 window.VIZOR_CONFIG = {
   SUPABASE_URL: 'https://yjytfjmemzvjsfyqozdt.supabase.co',
   SUPABASE_ANON_KEY: 'sb_publishable_UbkfbhCluTl51burH7Kr7Q_K1wvaeob',
-  OWNER_EMAIL: 'SEU_EMAIL_DE_DIRETOR'
+  OWNER_EMAIL: 'estiiloyahweh@gmail.com'
 };
